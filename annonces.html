@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Annonces Sénégal Élevage — parcourez les annonces pour matériel, animaux et produits d'élevage.">
+    <title>Annonces — Sénégal Élevage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="senegal-elevage-frontend.html" class="nav-brand">
+                🐄 Sénégal Élevage
+            </a>
+            <div class="nav-links">
+                <a href="senegal-elevage-frontend.html">Accueil</a>
+                <a href="annonces.html" class="active">Annonces</a>
+                <a href="creer_annonce.html">
+                    <button class="btn btn-primary">+ Créer une annonce</button>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Les Annonces</h1>
+            <p>Découvrez les meilleures offres en matériel, animaux et produits d'élevage</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="annonces-main">
+        <div class="container">
+            <!-- Search & Filters -->
+            <section class="search-filters">
+                <input type="search" class="search-input" placeholder="🔍 Rechercher une annonce (titre, région, type...)">
+                
+                <div class="filter-group">
+                    <label>Type de produit</label>
+                    <select class="filter-select" data-filter="type">
+                        <option value="">Tous les types</option>
+                        <option value="materiel">Matériel</option>
+                        <option value="animaux">Animaux</option>
+                        <option value="produits">Produits</option>
+                        <option value="services">Services</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Région</label>
+                    <select class="filter-select" data-filter="region">
+                        <option value="">Toutes les régions</option>
+                        <option value="dakar">Dakar</option>
+                        <option value="diourbel">Diourbel</option>
+                        <option value="fatick">Fatick</option>
+                        <option value="kaffrine">Kaffrine</option>
+                        <option value="kaolack">Kaolack</option>
+                        <option value="kedougou">Kédougou</option>
+                        <option value="kolda">Kolda</option>
+                        <option value="louga">Louga</option>
+                        <option value="matam">Matam</option>
+                        <option value="mbake">Mbacké</option>
+                        <option value="sedhiou">Sédhiou</option>
+                        <option value="saintlouis">Saint-Louis</option>
+                        <option value="tambacounda">Tambacounda</option>
+                        <option value="thies">Thiès</option>
+                        <option value="ziguinchor">Ziguinchor</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Tri</label>
+                    <select class="filter-select" data-filter="sort">
+                        <option value="recent">Plus récent</option>
+                        <option value="prix-asc">Prix (croissant)</option>
+                        <option value="prix-desc">Prix (décroissant)</option>
+                        <option value="populaire">Populaire</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Listings Grid -->
+            <section class="listings-grid">
+                <!-- Les annonces seront remplies dynamiquement par JavaScript -->
+            </section>
+
+            <!-- Load more -->
+            <div class="load-more-section">
+                <button class="btn btn-outline btn-large">Charger plus d'annonces</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Vous avez un produit à vendre ?</h2>
+            <p>Publiez votre annonce gratuitement et rejoignez notre communauté d'éleveurs</p>
+            <a href="creer_annonce.html" class="btn btn-primary btn-large">Créer une annonce maintenant</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sénégal Élevage</h3>
+                    <p>La plateforme de référence pour tous les éleveurs sénégalais. Achetez, vendez et partagez en toute confiance.</p>
+                    <div class="contact">
+                        <div><i class="fas fa-phone"></i> +221 76 464 45 97</div>
+                        <div><i class="fas fa-envelope"></i> contact@senegalelevage.sn</div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Catégories</h3>
+                    <ul>
+                        <li><a href="#">Matériel</a></li>
+                        <li><a href="#">Animaux</a></li>
+                        <li><a href="#">Produits</a></li>
+                        <li><a href="#">Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Ressources</h3>
+                    <ul>
+                        <li><a href="#">Guides d'élevage</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="socials">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sénégal Élevage. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

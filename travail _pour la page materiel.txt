@@ -1,0 +1,12 @@
+l'ideal serais de creer une page mateirel 
+une page animaux et une page animal ¨
+une pour produit 
+et une derniere pour les services 
+
+mais je trouve plus professionel 
+de faire de tel sorte que le programme arrive directement a recicler et faire la difference entre 
+l'annonce animal et les autre types d'annonces 
+pour cela il me faudras ecrire un algo et aussi modifier le JS present dans le code 
+pour l'adapter a cette requette 
+
+sinon nous serons dans l'obliguation de creer des pages differentes pour chaque type d'annonces 

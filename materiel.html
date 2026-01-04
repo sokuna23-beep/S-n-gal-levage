@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matériel d'élevage - Plateforme Sénégal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- En-tête avec navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Élevage<span class="logo-senegal">Sénégal</span></span>
+                </a>
+                <div class="nav-links">
+                    <a href="senegal-elevage-frontend.html"><i class="fas fa-home"></i> Accueil</a>
+                    <a href="#" class="active"><i class="fas fa-tools"></i> Matériel</a>
+                    <a href="#"><i class="fas fa-cow"></i> Bétail</a>
+                    <a href="#"><i class="fas fa-handshake"></i> Services</a>
+                    <a href="#"><i class="fas fa-user-circle"></i> Mon compte</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bannière principale -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Matériel d'élevage professionnel</h1>
+                <p>Tout l'équipement nécessaire pour votre élevage au Sénégal - Achat, location et vente</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Équipements</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">40+</span>
+                        <span class="stat-label">Fournisseurs</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">7</span>
+                        <span class="stat-label">Régions couvertes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section principale -->
+    <main class="container main-container">
+        <!-- Filtres par catégorie -->
+        <section class="filters-section">
+            <h2><i class="fas fa-filter"></i> Catégories de matériel</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">Tous les équipements</button>
+                <button class="filter-btn" data-category="bovin"><i class="fas fa-cow"></i> Bovin</button>
+                <button class="filter-btn" data-category="ovin"><i class="fas fa-sheep"></i> Ovin/Caprin</button>
+                <button class="filter-btn" data-category="avicole"><i class="fas fa-kiwi-bird"></i> Avicole</button>
+                <button class="filter-btn" data-category="veterinaire"><i class="fas fa-syringe"></i> Vétérinaire</button>
+                <button class="filter-btn" data-category="alimentation"><i class="fas fa-wheat-awn"></i> Alimentation</button>
+                <button class="filter-btn" data-category="cloture"><i class="fas fa-fence"></i> Clôtures</button>
+            </div>
+            
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Rechercher un équipement (ex: abreuvoir, mangeoire...)">
+            </div>
+        </section>
+
+        <!-- Grille de produits -->
+        <section class="products-section">
+            <h2><i class="fas fa-tools"></i> Équipements disponibles</h2>
+            <p class="section-subtitle">Trouvez le matériel adapté à votre élevage</p>
+            
+            <div class="products-grid" id="products-container">
+                <!-- Les produits seront générés dynamiquement avec JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de contact/commande -->
+    <div class="modal" id="contact-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Contacter le vendeur</h2>
+            <div class="modal-product-info">
+                <img id="modal-product-image" src="" alt="">
+                <div>
+                    <h3 id="modal-product-name"></h3>
+                    <p id="modal-product-price"></p>
+                    <p id="modal-product-category"></p>
+                </div>
+            </div>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="user-name">Votre nom complet</label>
+                    <input type="text" id="user-name" required placeholder="Ex: Mamadou Diop">
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-phone">Numéro de téléphone</label>
+                    <input type="tel" id="user-phone" required placeholder="Ex: 77 123 45 67">
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-region">Votre région</label>
+                    <select id="user-region" required>
+                        <option value="">Sélectionnez votre région</option>
+                        <option value="Dakar">Dakar</option>
+                        <option value="Thiès">Thiès</option>
+                        <option value="Diourbel">Diourbel</option>
+                        <option value="Saint-Louis">Saint-Louis</option>
+                        <option value="Tambacounda">Tambacounda</option>
+                        <option value="Kaolack">Kaolack</option>
+                        <option value="Kolda">Kolda</option>
+                        <option value="Ziguinchor">Ziguinchor</option>
+                        <option value="Louga">Louga</option>
+                        <option value="Fatick">Fatick</option>
+                        <option value="Kaffrine">Kaffrine</option>
+                        <option value="Kédougou">Kédougou</option>
+                        <option value="Sédhiou">Sédhiou</option>
+                        <option value="Matam">Matam</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message-type">Type de demande</label>
+                    <select id="message-type" required>
+                        <option value="">Sélectionnez</option>
+                        <option value="achat">Acheter le matériel</option>
+                        <option value="location">Louer le matériel</option>
+                        <option value="devis">Demander un devis</option>
+                        <option value="info">Plus d'informations</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-message">Message additionnel</label>
+                    <textarea id="user-message" rows="4" placeholder="Précisez votre demande (quantité, délai, etc.)"></textarea>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Envoyer la demande
+                    </button>
+                    <button type="button" class="btn-cancel close-modal">Annuler</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ÉlevageSénégal</h3>
+                    <p>Plateforme de digitalisation de l'élevage au Sénégal, connectant éleveurs, acheteurs et fournisseurs de matériel.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacts</h3>
+                    <p><i class="fas fa-phone"></i> Service client : 33 800 00 00</p>
+                    <p><i class="fas fa-envelope"></i> contact@elevagesenegal.sn</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dakar, Sicap Liberté II</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Langues</h3>
+                    <div class="language-selector">
+                        <button class="lang-btn active">Français</button>
+                        <button class="lang-btn">Wolof</button>
+                        <button class="lang-btn">Pulaar</button>
+                    </div>
+                    <p class="footer-note">Disponible dans toutes les régions du Sénégal</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 ÉlevageSénégal - Tous droits réservés</p>
+                <p>Conçu pour les éleveurs sénégalais</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

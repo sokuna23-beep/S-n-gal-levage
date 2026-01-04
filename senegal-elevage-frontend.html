@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sénégal Élevage — plateforme pour acheter et vendre matériel, animaux et produits d'élevage au Sénégal.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!--code de favicon-->
+        <link rel="icon" href="data:image/svg+xml,
+        <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+        <text y='0.9em' font-size='90'>🐄</text>
+        </svg>
+        " type="image/svg+xml">
+        
+
+    <title>Sénégal Élevage - Plateforme d'Élevage</title>
+   
+</head>
+<body>
+     <!-- En-tête avec navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Élevage<span class="logo-senegal">Sénégal</span></span>
+                </a>
+                <div class="nav-links">
+                    <a href="senegal-elevage-frontend.html"><i class="fas fa-home"></i> Accueil</a>
+                    <a href="materiel.html" class="active"><i class="fas fa-tools"></i> Matériel</a>
+                    <a href="creer_annonce.html"><i class="fas fa-box"></i> Crée une annonce</a>
+                    <a href="#"><i class="fas fa-handshake"></i> Services</a>
+                    <a href="#"><i class="fas fa-user-circle"></i> Mon compte</a>
+                    <a href="inscription.html"><i class="fas fa-user-circle"></i>Inscription</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!--
+ j'ai commenté cette partie pour tester une nouvelle nav
+    <nav> 
+        <div class="container">
+            <a href="#" class="nav-brand">
+                 Sénégal Élevage
+            </a>
+            <div class="nav-links">
+             <a href="annonces.html">annonces</a>
+                <a href="#dashboard">Tableau de bord</a>
+                <a href="creer_annonce.html">
+                <button class="btn btn-primary" id="btn_annonce">Créer une annonce</button>
+                </a>
+            </div>
+        </div>
+    </nav>
+-->
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div>
+                    <h1>Bienvenue sur <span class="highlight">Sénégal Élevage</span></h1>
+                    <p>La plateforme innovante dédiée à tous les éleveurs sénégalais. Vendez, achetez et échangez du matériel d'élevage, des animaux et des produits issus de l'élevage en toute sécurité.</p>
+                    <div class="hero-buttons">
+                        <a href="annonces.html" class="btn btn-primary">Parcourir les annonces →</a>
+                       <a href="creer_annonce.html" class=" btn-outline">Créer une annonce</a>
+                    </div>
+                </div>
+                <div class="hero-grid">
+                    <div class="card">
+                        <div class="card-icon">🔧</div>
+                        <div class="card-title">Matériel</div>
+                        <div class="card-description">Abreuvoirs, cages, équipements et outils</div>
+                    </div>
+                    <div class="card">
+                    <div class="card-icon">🐑🐐🐓🐇</div>
+                    <div class="card-title">Animaux</div>
+                    <div class="card-description">Bovins, ovins, caprins, volailles, poissons</div>
+                </div>
+
+                    <div class="card">
+                        <div class="card-icon">📦</div>
+                        <div class="card-title">Produits</div>
+                        <div class="card-description">Lait, œufs, viande, cuir et autres</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🌍</div>
+                        <div class="card-title">Partout</div>
+                        <div class="card-description">À travers tout le Sénégal</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Pourquoi Sénégal Élevage ?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <div class="feature-title">Communauté</div>
+                    <div class="feature-subtitle">Connectez-vous avec d'autres éleveurs</div>
+                    <div class="feature-description">Rejoignez une communauté croissante d'éleveurs sénégalais partageant les mêmes objectifs.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <div class="feature-title">Sécurité</div>
+                    <div class="feature-subtitle">Plateforme sécurisée et fiable</div>
+                    <div class="feature-description">Transactions sécurisées et vérification des utilisateurs pour votre tranquillité d'esprit.</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <div class="feature-title">Portée</div>
+                    <div class="feature-subtitle">Accès à un marché plus large</div>
+                    <div class="feature-description">Atteignez des clients et des partenaires à travers tout le Sénégal facilement.</div>
+                </div>
+            </div>
+        </div>
+        <div></div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Prêt à commencer ?</h2>
+            <Up>Créez votre compte et publiez votre première annonce dès aujourd'hui</p>
+            <a href="inscription.html" class="btn">creer un compte </a>
+        </div>
+    </section>
+
+    <!-- Listings Section -->
+    <section id="listings" class="listings-section">
+        <div class="container">
+            <div class="listings-header">
+                <h2>Parcourir les annonces</h2>
+                    <div class="filters">
+                    <div class="filter-group">
+                        <label>Rechercher</label>
+                        <input type="text" placeholder="Titre ou description...">
+                    </div>
+                    <div class="filter-group">
+                        <label>Type</label>
+                        <select>
+                            <option>Tous les types</option>
+                            <option>Matériel</option>
+                            <option>Animaux</option>
+                            <option>Produits</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Région</label>
+                        <select>
+                                <option>Toutes les régions</option>
+                                <option value="dakar">Dakar</option>
+                                <option value="diourbel">Diourbel</option>
+                                <option value="fatick">Fatick</option>
+                                <option value="kaffrine">Kaffrine</option>
+                                <option value="kaolack">Kaolack</option>
+                                <option value="kedougou">Kédougou</option>
+                                <option value="kolda">Kolda</option>
+                                <option value="louga">Louga</option>
+                                <option value="mbake">Mbacké</option>
+                                <option value="sedhiou">Sédhiou</option>
+                                <option value="saintlouis">Saint-Louis</option>
+                                <option value="tambacounda">Tambacounda</option>
+                                <option value="thies">Thiès</option>
+                                <option value="ziguinchor">Ziguinchor</option>
+                                <option value="you know">you know</option>
+                         </select>
+                    </div>
+                    <div class="filter-group filters-actions">
+                        <button class="btn btn-reset">Réinitialiser</button>
+                        <button class="btn btn-send">Envoyer l'annonce</button>
+                    </div>
+                </div>
+            </div>
+<div class="listing-cards-container">
+                <!-- Listing Card 1 -->
+                <div class="listing-card">
+                    <div class="listing-content">
+                          <img src="materiel.jpg" onerror="this.src='placeholder.svg'" alt="Matériel pour animaux" class="listing-image">
+                        <div class="listing-title">matériaux destiner au animaux</div>
+                        <!--mettre des images de materiaux-->
+                        <div class="listing-description">Abreuvoirs de haute qualité, faciles à installer et à entretenir. Parfaits pour les élevages modernes.</div>
+                        <div class="listing-meta">📍 Dakar</div>        
+                        <div class="listing-tags">
+                            <span class="tag tag-type">Matériel</span>
+                            <span class="tag tag-status">Actif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Listing Card 2 -->
+                <div class="listing-card">
+                    <img src="volaille.jpg" onerror="this.src='placeholder.svg'" alt="Volaille de qualité" class="listing-image">
+                    <div class="listing-content">
+                       
+                        <div class="listing-title">volaille de qualité</div>
+                        <div class="listing-description">Poules pondeuses saines et productives. Livraison possible dans toute la région.</div>
+                        <div class="listing-meta">📍 Kaolack</div>
+                    
+                        <div class="listing-tags">
+                            <span class="tag tag-type">Animal</span>
+                            <span class="tag tag-status">Actif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Listing Card 3 -->
+                <div class="listing-card">
+                    <div class="listing-content">
+                          <img src="viande.jpg" onerror="this.src='placeholder.svg'" alt="Viande de qualité" class="listing-image">
+                        <div class="listing-title">viande de haute qualité</div>
+                        <div class="listing-description">Lait de qualité premium, collecté quotidiennement. Disponible en petites et grandes quantités.</div>
+                        <div class="listing-meta">📍 Saint-Louis</div>
+                        <div class="listing-tags">
+                            <span class="tag tag-type">Produit</span>
+                            <span class="tag tag-status">Actif</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>À propos</h3>
+                    <p>Sénégal Élevage est une plateforme innovante dédiée au développement du secteur de l'élevage au Sénégal.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Catégories</h3>
+                    <ul>
+                        <li><a href="materiel.html">Matériel</a></li>
+                       
+                        <li><a href="materiel.html">Animaux</a></li>
+                        <li><a href="materiel.html">Produits</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Aide</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Conditions</a></li>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@senegal-elevage.sn</p>
+                    <p>Téléphone: +221 76 464 45 97</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sénégal Élevage. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+
+   
+</body>
+</html>
